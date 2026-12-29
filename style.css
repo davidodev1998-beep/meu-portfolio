@@ -44,10 +44,8 @@ label {
 input, textarea {
     width: 100%;
     margin-bottom: 10px;
-}
-
-input {
     padding: 8px;
+    border-radius: 15px;
 }
 
 textarea {
@@ -55,7 +53,7 @@ textarea {
 }
 
 button{
-    background-color: rgb(26, 73, 51);
+    background-color: rgb(16, 51, 35);
     color: white;
     padding: 8px;
     border: none;
