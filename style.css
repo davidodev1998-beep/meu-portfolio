@@ -53,8 +53,8 @@ textarea {
 }
 
 button{
-    background-color: rgb(16, 51, 35);
-    color: white;
+    background-color: white;
+    color: rgb(26, 73, 51);
     padding: 8px;
     border: none;
     border-radius: 15px;
@@ -63,4 +63,8 @@ button{
 
 h2 {
     margin-top: 32px;
+}
+
+#contato{
+    text-align: center;
 }
